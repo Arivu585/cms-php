@@ -1,0 +1,9 @@
+<?php
+	session_start();
+	unset($_SESSION["stfid"]);
+	unset($_SESSION["stfname"]);
+	unset($_SESSION["stfreg"]);
+	unset($_SESSION["stfdepid"]);
+	unset($_SESSION["stfdepname"]);
+	header("location:../index.php");
+?>

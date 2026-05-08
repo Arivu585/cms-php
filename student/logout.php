@@ -1,0 +1,9 @@
+<?php
+	session_start();
+	unset($_SESSION["stdid"]);
+	unset($_SESSION["stdname"]);
+	unset($_SESSION["stdreg"]);
+	unset($_SESSION["clsid"]);
+	unset($_SESSION["depid"]);
+	header("location:../index.php");
+?> 
